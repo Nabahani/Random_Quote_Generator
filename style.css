@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to left bottom, lightgreen, lightblue);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, .2);
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, .3);
+    width: 90%;
+    margin: 10px;
+}
+
+.heading {
+    font-weight: 700;
+    font-size: 35px;
+}
+
+.qoute {
+    font-weight: 600;
+    font-size: 30px;
+}
+
+#author {
+    font-style: italic;
+    font-size: 22px;
+}
+
+#btn {
+    padding: 10px;
+    text-transform: uppercase;
+    width: 250px;
+    border-radius: 5px;
+    border-color: rgba(255, 255, 255, .6);
+    background-color: rgba(255, 255, 255, .3);
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#btn:hover {
+    color: green;
+    background-color: rgba(255, 255, 255, .6);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .3);
+}
